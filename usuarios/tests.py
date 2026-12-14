@@ -10,7 +10,7 @@ class TerminosTests(TestCase):
 
         self.assertEqual(response.status_code, 200)
         self.assertTemplateUsed(response, 'usuarios/terminos.html')
-        self.assertContains(response, 'Términos y Condiciones')
+        self.assertIn('Chicha Barber Studio', response.content.decode('utf-8'))
 
 
 class UsuarioModelTest(TestCase):
